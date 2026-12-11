@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.flintiva/hirescout",
+  "title": "HireScout: Career Site Jobs, Hiring Companies & Resume Matcher",
+  "description": "Search 2M+ direct career-site jobs, B2B hiring companies & verified contacts, and match resumes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/flintiva/career-site-jobs-api",
+  "repository": {
+    "url": "https://github.com/flintiva/hirescout-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://flintiva--career-site-jobs-api.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APIFY_API_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
