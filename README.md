@@ -107,6 +107,7 @@ If your client connects directly to the Actor Standby server with a Bearer Apify
 
 | Tool | Purpose | Key Parameters | Pricing |
 | :--- | :--- | :--- | :--- |
+| `preview_job_market_count` | Free (`$0.00`) | Preview matching direct-employer job and company counts across 38+ ATS systems before pulling paid rows |
 | `search_career_site_jobs` | Search 2M+ live-verified open jobs straight from 50K+ employer career sites across all industries | `keywords`, `plainEnglishQuery`, `countries`, `locations`, `radiusKm`, `workplaceTypes`, `onlyWithSalary`, `minSalaryUsd`, `mustHaveSkills`, `departments`, `atsPlatforms`, `timeRange`, `postedWithinHours`, `onlyNewJobs`, `countOnly`, `maxResults` | `$0.00` for `countOnly: true` previews & zero-new-job runs; `$0.0029–$0.0045` per live-verified job |
 | `find_hiring_companies` | Discover fast-hiring companies across 30K+ employers with 7d/30d hiring velocity, newly hiring departments, verified emails & EU directors | `keywords`, `mustHaveSkills`, `excludeSkills`, `countries`, `companies`, `seedCompany`, `enrichCompanyContacts`, `requireVerifiedEmail`, `outputSchemaPreset`, `maxResults` | `$0.0029–$0.0045` per deduplicated company + `$0.0010–$0.0015` contact & leadership enrichment |
 | `match_resume_to_jobs` | Score any Tech or Non-Tech candidate resume `0 to 100` against 2M+ live employer career-site jobs with skill gaps and direct apply URLs | `resumeText`, `countries`, `locations`, `workplaceTypes`, `onlyWithSalary`, `minSalaryUsd`, `hideGhostJobs`, `excludeSecurityClearance`, `maxResults` | `$0.0029–$0.0045` per live-verified matched job (zero LLM token cost) |
@@ -132,6 +133,15 @@ Explore ready-to-run public examples covering Tech, Healthcare, Finance, Sales, 
 - [Fortune 500 & Big Tech Jobs (Workday, Oracle, iCIMS, Apple)](https://apify.com/flintiva/career-site-jobs-api/examples/fortune-500-workday-oracle-icims-enterprise-jobs-feed)
 - [Fresh Direct-Employer Jobs Posted in Last 24 Hours (Daily)](https://apify.com/flintiva/career-site-jobs-api/examples/fresh-jobs-posted-last-24-hours-daily-feed)
 - [Match Any Candidate Resume to 2M+ Live Career Site Jobs](https://apify.com/flintiva/career-site-jobs-api/examples/match-candidate-resume-to-live-career-sites)
+
+## Related B2B Data & MCP Tools by Flintiva
+
+Combine all four live-verified Flintiva Actors and remote MCP servers for full-funnel prospecting, enrichment, and compliance:
+
+* **[ShopRadar: Shopify Store Leads Scraper](https://apify.com/flintiva/shopify-store-leads-pixels):** Find live-verified Shopify stores across 3M+ domains by installed apps, 32 ad pixels (Meta, TikTok, Google, CTV), AOV, and MX-verified emails. Pair with StackRadar to cover non-Shopify e-commerce and B2B SaaS domains.
+* **[HireScout: Career Site & ATS Jobs API](https://apify.com/flintiva/career-site-jobs-api):** Search 2M+ direct-employer open jobs and 30K+ hiring companies across 50K+ career sites (Workday, Greenhouse, Oracle, iCIMS, Ashby, Lever) with USD salaries, 190+ skills, and verified contacts. Pair with StackRadar to target fast-hiring teams missing your software category.
+* **[EntityScout: Secretary of State Business Search](https://apify.com/flintiva/secretary-of-state-business-search):** Verify 13.6M+ US Secretary of State filings, UK Companies House, GLEIF LEI parent trees, SEC Form D startups, UCC liens, officers, and OFAC sanctions. Pair with ShopRadar or HireScout to verify legal entities and officers before enterprise outreach.
+* **[StackRadar: Website Tech Stack Scraper](https://apify.com/flintiva/website-tech-stack-leads-scraper):** Discover B2B website leads across 1M+ ranked domains by tech stack and missing-tool whitespace, or scan URLs for 3K+ web & DNS SaaS tools, verified emails, phones, and DMARC health. Pair with EntityScout to enrich newly funded companies with live tech-stack signals.
 
 ## Support & License
 
